@@ -11,6 +11,6 @@ if (!PORT) {
 const api = express();
 api.use("/", app);
 
-api.listen(PORT, () => {
+api.listen(Number(PORT), "0.0.0.0", () => {
   console.log(`API running on ${PORT}`);
 });
